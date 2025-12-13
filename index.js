@@ -1,5 +1,5 @@
-var a = 2;
+var unused = 123
 
-const b;
-
-b = 4;
+function test() {
+  console.log("hello")
+}
